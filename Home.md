@@ -95,5 +95,5 @@ J - 2020年9月
 
 ### 教程PDF下载地址
 
-[点击下载](https://github.com/dmchppos/dmch-ppos/blob/master/DMCH%E8%8A%82%E7%82%B9%E4%BB%A3%E8%BF%90%E7%BB%B4-%E5%AE%A2%E6%88%B7%E6%95%99%E7%A8%8B%E7%AE%80%E6%98%93%E7%89%88.pdf)
+[点击下载](https://raw.githubusercontent.com/dmchppos/dmch-ppos/master/DMCH%E8%8A%82%E7%82%B9%E4%BB%A3%E8%BF%90%E7%BB%B4-%E5%AE%A2%E6%88%B7%E6%95%99%E7%A8%8B%E7%AE%80%E6%98%93%E7%89%88.pdf)
 
